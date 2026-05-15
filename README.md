@@ -1,6 +1,7 @@
 # portfolio-webapp
 Professional Portfolio Website showcasing web &amp; mobile application development POCs for client acquisition.
 Check the website: https://portfoliojogendrasinghgenai.netlify.app/#home
+
 My Freelancing Portfolio: Web Applications
 
 Welcome to my professional portfolio! This website demonstrates my capabilities in full-stack web and mobile application development, showcasing real Proof of Concepts (POCs) designed to solve practical business problems. It is a hands-on demonstration of my consulting expertise and technical skills.
